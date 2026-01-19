@@ -8,11 +8,13 @@ import VideoGallery from './components/VideoGallery';
 import Services from './components/Services';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
+import Map from './components/Map';
 import MobileCallButton from './components/MobileCallButton';
+import InstagramFeed from './components/InstagramFeed';
 
 const App: React.FC = () => {
   useEffect(() => {
-    // Simple reveal animation observer could be added here
+    // Reveal animations or analytics can be initialized here
   }, []);
 
   return (
@@ -75,6 +77,8 @@ const App: React.FC = () => {
         <section id="contact" className="py-20 bg-white border-t border-gray-100">
           <Contact />
         </section>
+
+        <Map />
       </main>
 
       <footer className="bg-[#1a1a1a] text-white py-12">
@@ -82,7 +86,7 @@ const App: React.FC = () => {
           <h3 className="font-serif text-2xl mb-4 italic">The Rich Pages</h3>
           <p className="text-gray-400 mb-8 max-w-md mx-auto">Luxury Candid & Destination Wedding Photography based in Delhi NCR. Preserving your legacy with elegance.</p>
           <div className="flex justify-center space-x-6 mb-8">
-            <a href="#" className="hover:text-gold transition-colors">Instagram</a>
+            <a href="http://instagram.com/therichpagesphotography/" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">Instagram</a>
             <a href="#" className="hover:text-gold transition-colors">Facebook</a>
             <a href="#" className="hover:text-gold transition-colors">Pinterest</a>
             <a href="#" className="hover:text-gold transition-colors">Vimeo</a>
@@ -90,6 +94,8 @@ const App: React.FC = () => {
           <p className="text-xs text-gray-600">© {new Date().getFullYear()} The Rich Pages. All rights reserved.</p>
         </div>
       </footer>
+      
+      <InstagramFeed />
     </div>
   );
 };
